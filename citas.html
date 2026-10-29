@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Solicita tu cita · Ariadna Echavarría</title>
-<meta name="description" content="Página de reserva de cita para primera consulta o seguimiento con Ariadna Echavarría.">
+<title>Solicita tu cita · Ariadna Echavarría Rodríguez</title>
+<meta name="description" content="Página de reserva de cita para primera consulta o seguimiento con Ariadna Echavarría Rodríguez.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,11 +108,27 @@ a{ color:var(--accent); }
   .footer-brand{ grid-column:1 / -1; }
 }
 @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+
+/* ---------- Tarjetas (Atención y Citas, solo en pantallas anchas) ---------- */
+@media (min-width:900px){
+  main.tarjetas{ max-width:1100px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.2rem; align-content:start; }
+  main.tarjetas > *{ grid-column:1 / -1; }
+  main.tarjetas > .block{ grid-column:auto; position:relative; background:var(--card); border:1px solid var(--line) !important; border-radius:16px; padding:1.6rem 1.7rem !important; }
+  main.tarjetas > .block.ancho, main.tarjetas > .block.texto{ grid-column:1 / -1; }
+  main.tarjetas > .block.texto{ background:none; border:0 !important; padding:0 !important; }
+  main.tarjetas > .block:has(> .btnrow){ padding-bottom:5.6rem !important; }
+  main.tarjetas > .block > .btnrow{ position:absolute; left:1.7rem; bottom:1.6rem; margin:0; }
+  main.tarjetas .ancho .report-list{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; margin-top:1rem; }
+  main.tarjetas .ancho .report-list li{ border:1px solid var(--line) !important; border-radius:12px; padding:1.1rem 1.2rem !important; background:var(--bg); }
+  main.tarjetas .report-list .rmeta{ color:var(--accent); font-weight:600; font-size:.95rem; }
+  main.tarjetas > .block > :nth-last-child(-n+2), main.tarjetas .ancho .report-list li{ margin-bottom:0; }
+  body:has(main.tarjetas) .footer-top, body:has(main.tarjetas) .footer-bottom .inner{ max-width:1100px; }
+}
 </style>
 </head>
 <body id="top">
 <header class="nav">
-  <a class="brand" href="index.html">Ariadna Echavarría</a>
+  <a class="brand" href="index.html">Ariadna Echavarría Rodríguez</a>
   <button class="navtoggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleNav(this)">☰</button>
   <nav class="navlinks" id="navlinks">
     <a href="sobre.html"><span class="lang-es">Sobre mí</span><span class="lang-en">About</span></a>
@@ -126,10 +142,10 @@ a{ color:var(--accent); }
   </nav>
 </header>
 
-<main class="wrap page">
+<main class="wrap page tarjetas">
   <h1 class="page-title"><span class="lang-es">Reserva tu consulta</span><span class="lang-en">Book your appointment</span></h1>
 
-  <div class="block" style="border-top:0; padding-top:0;">
+  <div class="block texto" style="border-top:0; padding-top:0;">
     <p class="lang-es">Elige el tipo de consulta que mejor se adapta a tu situación.</p>
     <p class="lang-en">Choose the appointment type that best fits your situation.</p>
   </div>
@@ -158,8 +174,14 @@ a{ color:var(--accent); }
     </div>
   </div>
 
-  <p class="note lang-es">Los horarios se muestran en tu zona horaria. Al reservar recibirás un correo de confirmación con el enlace de Google Meet; si usas Google Calendar, la cita se añadirá automáticamente a tu agenda. Las citas tienen una tolerancia de espera de hasta 15 minutos desde la hora pautada.</p>
-  <p class="note lang-en">Times are shown in your time zone. When you book you will receive a confirmation email with the Google Meet link; if you use Google Calendar, the appointment will be added to your calendar automatically. Appointments have a waiting tolerance of up to 15 minutes from the scheduled time.</p>
+  <div class="block ancho">
+    <h3><span class="lang-es">Evaluación diagnóstica</span><span class="lang-en">Diagnostic assessment</span></h3>
+    <p class="lang-es">No se reserva desde esta página: <strong>solo se ofrece después de una primera consulta</strong>, y si es lo indicado, ahí te explico cómo reservar. <a href="atencion.html#evaluacion">Más información</a>.</p>
+    <p class="lang-en">It can't be booked from this page: <strong>it is only offered after a first appointment</strong>, and if it's the right option for you, I'll explain then how to book. <a href="atencion.html#evaluacion">More information</a>.</p>
+  </div>
+
+  <p class="note lang-es">Los horarios se muestran en la zona horaria configurada en tu Google Calendar: si estás de viaje o fuera de España, revísala antes de reservar para no equivocarte de hora. Al reservar recibirás un correo de confirmación con el enlace de Google Meet; si usas Google Calendar, la cita se añadirá automáticamente a tu agenda. Las citas tienen una tolerancia de espera de hasta 15 minutos desde la hora pautada.</p>
+  <p class="note lang-en">Times are shown in the time zone set in your Google Calendar: if you are travelling or outside Spain, check it before booking so you don't get the time wrong. When you book you will receive a confirmation email with the Google Meet link; if you use Google Calendar, the appointment will be added to your calendar automatically. Appointments have a waiting tolerance of up to 15 minutes from the scheduled time.</p>
   <p class="note lang-es" style="margin-top:.8rem;">Si no estás seguro de qué tipo de consulta necesitas, escribe a <a href="mailto:info@ariechavarria.com">info@ariechavarria.com</a> o envía un WhatsApp al <a href="https://wa.me/34623976730">+34 623 97 67 30</a>.</p>
   <p class="note lang-en" style="margin-top:.8rem;">If you are not sure which appointment type you need, email <a href="mailto:info@ariechavarria.com">info@ariechavarria.com</a> or send a WhatsApp to <a href="https://wa.me/34623976730">+34 623 97 67 30</a>.</p>
 </main>

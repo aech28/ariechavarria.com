@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Atención · Ariadna Echavarría</title>
+<title>Atención · Ariadna Echavarría Rodríguez</title>
 <meta name="description" content="Citas, recetas, informes y cancelaciones.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -165,11 +165,27 @@ details p{ margin-top:.7rem; font-size:.96rem; color:#43463f; }
 .report-list a:hover .rmeta{ color:var(--accent); }
 .report-list .rname{ font-weight:600; font-size:.97rem; }
 .report-list .rmeta{ color:var(--muted); font-size:.88rem; text-align:right; }
+
+/* ---------- Tarjetas (Atención y Citas, solo en pantallas anchas) ---------- */
+@media (min-width:900px){
+  main.tarjetas{ max-width:1100px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.2rem; align-content:start; }
+  main.tarjetas > *{ grid-column:1 / -1; }
+  main.tarjetas > .block{ grid-column:auto; position:relative; background:var(--card); border:1px solid var(--line) !important; border-radius:16px; padding:1.6rem 1.7rem !important; }
+  main.tarjetas > .block.ancho, main.tarjetas > .block.texto{ grid-column:1 / -1; }
+  main.tarjetas > .block.texto{ background:none; border:0 !important; padding:0 !important; }
+  main.tarjetas > .block:has(> .btnrow){ padding-bottom:5.6rem !important; }
+  main.tarjetas > .block > .btnrow{ position:absolute; left:1.7rem; bottom:1.6rem; margin:0; }
+  main.tarjetas .ancho .report-list{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; margin-top:1rem; }
+  main.tarjetas .ancho .report-list li{ border:1px solid var(--line) !important; border-radius:12px; padding:1.1rem 1.2rem !important; background:var(--bg); }
+  main.tarjetas .report-list .rmeta{ color:var(--accent); font-weight:600; font-size:.95rem; }
+  main.tarjetas > .block > :nth-last-child(-n+2), main.tarjetas .ancho .report-list li{ margin-bottom:0; }
+  body:has(main.tarjetas) .footer-top, body:has(main.tarjetas) .footer-bottom .inner{ max-width:1100px; }
+}
 </style>
 </head>
 <body id="top">
 <header class="nav">
-  <a class="brand" href="index.html">Ariadna Echavarría</a>
+  <a class="brand" href="index.html">Ariadna Echavarría Rodríguez</a>
   <button class="navtoggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleNav(this)">☰</button>
   <nav class="navlinks" id="navlinks">
     <a href="sobre.html"><span class="lang-es">Sobre mí</span><span class="lang-en">About</span></a>
@@ -183,7 +199,7 @@ details p{ margin-top:.7rem; font-size:.96rem; color:#43463f; }
     </span>
   </nav>
 </header>
-<main class="wrap page">
+<main class="wrap page tarjetas">
   <h1 class="page-title"><span class="lang-es">Atención</span><span class="lang-en">Care</span></h1>
 
   <div class="block">
@@ -211,7 +227,45 @@ details p{ margin-top:.7rem; font-size:.96rem; color:#43463f; }
     </div>
   </div>
 
-  <div class="block">
+  <div class="block ancho" id="evaluacion" style="scroll-margin-top:80px;">
+    <h3><span class="lang-es">Evaluación diagnóstica</span><span class="lang-en">Diagnostic assessment</span></h3>
+    <!-- El aviso se oculta solo a partir del 11/1/2027 (ver script al final) -->
+    <div data-hasta="2027-01-11T00:00:00+01:00" style="background:var(--accent-soft); border-radius:10px; padding:.7rem 1rem; margin-bottom:1rem; font-size:.93rem; color:var(--accent);">
+      <span class="lang-es">Las citas de evaluación volverán a estar disponibles a partir del 11 de enero de 2027.</span>
+      <span class="lang-en">Assessment appointments will be available again from 11 January 2027.</span>
+    </div>
+    <p class="lang-es">Cuando hace falta una valoración más profunda que la de una consulta habitual, propongo una evaluación en dos pasos. <strong>Solo se ofrece después de una primera consulta</strong>: si es lo indicado, ahí te explico cómo reservar. Cada paso se abona al reservarlo.</p>
+    <p class="lang-en">When a more in-depth assessment is needed than a regular appointment allows, I offer a two-step assessment. <strong>It is only offered after a first appointment</strong>: if it's the right option for you, I'll explain then how to book. Each step is paid when booked.</p>
+
+    <ul class="report-list" style="border-bottom: none;">
+      <li style="display:block; padding:1rem 0; border-top: none; border-bottom: none;">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:.5rem;">
+          <span class="rname"><span class="lang-es">1. Evaluación</span><span class="lang-en">1. Assessment</span></span>
+          <span class="rmeta"><span class="lang-es">180 €</span><span class="lang-en">€180</span></span>
+        </div>
+        <p class="lang-es" style="font-size:.93rem; color:var(--muted); margin:0;">Después de la primera consulta, preparo la evaluación (30 minutos de trabajo previo). Luego hacemos la sesión de evaluación, de 1 h 30.</p>
+        <p class="lang-en" style="font-size:.93rem; color:var(--muted); margin:0;">After the first appointment, I prepare the assessment (30 minutes of work beforehand). Then we have the assessment session, lasting 1 h 30.</p>
+      </li>
+      <li style="display:block; padding:1rem 0; border-top: 1px solid var(--line); border-bottom: none;">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:.5rem;">
+          <span class="rname"><span class="lang-es">2. Devolución y plan</span><span class="lang-en">2. Feedback and plan</span></span>
+          <span class="rmeta"><span class="lang-es">180 €</span><span class="lang-en">€180</span></span>
+        </div>
+        <p class="lang-es" style="font-size:.93rem; color:var(--muted); margin:0;">Después de la evaluación, analizo e integro toda la información (1 h de trabajo previo). Luego, en una sesión de 1 h, te explico los resultados y te propongo un plan u orientación.</p>
+        <p class="lang-en" style="font-size:.93rem; color:var(--muted); margin:0;">After the assessment, I analyse and bring together all the information (1 hour of work beforehand). Then, in a 1-hour session, I explain the results and propose a plan or guidance.</p>
+      </li>
+      <li style="display:block; padding:1rem 0; border-top: 1px solid var(--line); border-bottom: none;">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:.5rem;">
+          <span class="rname"><span class="lang-es">Sesiones adicionales de evaluación, si hacen falta</span><span class="lang-en">Additional assessment sessions, if needed</span></span>
+          <span class="rmeta"><span class="lang-es">Sin costo adicional</span><span class="lang-en">No extra charge</span></span>
+        </div>
+        <p class="lang-es" style="font-size:.93rem; color:var(--muted); margin:0;">Si la evaluación necesita más de una sesión para completarse, las sesiones extra ya están incluidas. Te ofrezco horarios durante el mes siguiente a la evaluación; si ninguno te va bien, la coordinamos más adelante, también sin costo.</p>
+        <p class="lang-en" style="font-size:.93rem; color:var(--muted); margin:0;">If the assessment needs more than one session to be completed, the extra sessions are already included. I'll offer you times during the month after the assessment; if none work for you, we'll arrange it later, also at no extra charge.</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="block ancho">
   <h3><span class="lang-es">Informes</span><span class="lang-en">Medical reports</span></h3>
   <ul class="report-list" style="border-bottom: none;">
     <li style="display:block; padding:1rem 0; border-top: none; border-bottom: none;">
@@ -321,6 +375,10 @@ function closeNav(){
   try{ l = localStorage.getItem('lang') || 'es'; }catch(e){}
   setLang(l);
 })();
+// Oculta los avisos con fecha de vencimiento (data-hasta)
+document.querySelectorAll('[data-hasta]').forEach(function(el){
+  if(new Date() >= new Date(el.getAttribute('data-hasta'))) el.style.display = 'none';
+});
 
 </script>
 </body>

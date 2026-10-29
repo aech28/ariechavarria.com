@@ -39,7 +39,7 @@ body.en .lang-en{ display:revert; }
 }
 .brand{ font-family:"Fraunces",serif; font-size:1.05rem; color:var(--ink); text-decoration:none; white-space:nowrap; }
 .navlinks{ display:flex; align-items:center; gap:1.35rem; }
-.navlinks a{ color:var(--ink); text-decoration:none; font-size:.92rem; }
+.navlinks a{ color:var(--ink); text-decoration:none; font-size:.92rem; white-space:nowrap; }
 .navlinks a:hover{ color:var(--accent); }
 .navlinks a[aria-current="page"]{ color:var(--accent); font-weight:500; }
 .navtoggle{ display:none; background:none; border:0; cursor:pointer; font-size:1.5rem; line-height:1; color:var(--ink); }
@@ -58,7 +58,7 @@ body.en .lang-en{ display:revert; }
 .nav-cta.btn:hover{ opacity:1; color:var(--on-accent) !important; }
 .nav-cta .btn{ padding:.65rem 1.4rem; font-size:.92rem; color:var(--on-accent) !important; }
 
-@media (max-width:780px){
+@media (max-width:960px){
   .navtoggle{ display:block; }
   .navlinks{
     display:none; position:absolute; top:100%; left:0; right:0;

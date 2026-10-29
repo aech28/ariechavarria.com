@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página no encontrada · Ariadna Echavarría Rodríguez</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script>try{ if(localStorage.getItem('tema') === 'claro') document.documentElement.dataset.theme = 'light'; }catch(e){}</script>
+<link rel="stylesheet" href="/estilos.css">
+</head>
+<body id="top">
+<header class="nav">
+  <a class="brand" href="/index.html">Ariadna Echavarría Rodríguez</a>
+  <button class="navtoggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleNav(this)">☰</button>
+  <nav class="navlinks" id="navlinks">
+    <a href="/sobre.html"><span class="lang-es">Sobre mí</span><span class="lang-en">About</span></a>
+    <a href="/atencion.html"><span class="lang-es">Atención</span><span class="lang-en">Care</span></a>
+    <a href="/faq.html">FAQ</a>
+    <a href="/contacto.html"><span class="lang-es">Contacto</span><span class="lang-en">Contact</span></a>
+    <a class="nav-cta btn" href="/citas.html"><span class="lang-es">Solicita tu cita</span><span class="lang-en">Book now</span></a>
+    <span class="langswitch" role="group" aria-label="Idioma / Language">
+      <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </span>
+    <button class="themetoggle" onclick="toggleTheme()" aria-label="Modo claro / oscuro" title="Modo claro / oscuro"><span class="icon-sol">☀</span><span class="icon-luna">☾</span></button>
+  </nav>
+</header>
+<main class="wrap page">
+  <h1 class="page-title"><span class="lang-es">Esta página no existe</span><span class="lang-en">This page doesn't exist</span></h1>
+  <p class="lang-es">Puede que el enlace esté mal escrito o que la página se haya movido.</p>
+  <p class="lang-en">The link may be mistyped, or the page may have moved.</p>
+  <div class="btnrow" style="margin-top:1.4rem;">
+    <a class="btn" href="/index.html"><span class="lang-es">Ir al inicio</span><span class="lang-en">Go to home page</span></a>
+    <a class="btn-outline" href="/citas.html"><span class="lang-es">Reservar una cita</span><span class="lang-en">Book an appointment</span></a>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-col footer-brand">
+      <div class="fname">Ariadna Echavarría Rodríguez</div>
+      <p><span class="lang-es">Médica especialista en psiquiatría de adultos</span><span class="lang-en">Medical doctor specialized in adult psychiatry</span></p>
+      <p><span class="lang-es">Atención online</span><span class="lang-en">Online care</span></p>
+      <p class="pie-urgencias"><span class="lang-es">No atiendo urgencias. Si estás en riesgo, llama al 112 o al 024.</span><span class="lang-en">I don't provide emergency care. If you are at risk, call 112 or 024 (Spain).</span></p>
+    </div>
+    <div class="footer-col">
+      <h4><span class="lang-es">Contacto</span><span class="lang-en">Contact</span></h4>
+      <ul>
+        <li><a href="https://wa.me/34623976730" target="_blank" rel="noopener">+34 623 97 67 30</a></li>
+        <li><a href="mailto:info@ariechavarria.com">info@ariechavarria.com</a></li>
+        <li><a href="/citas.html"><span class="lang-es">Solicita tu cita</span><span class="lang-en">Book an appointment</span></a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4><span class="lang-es">Secciones</span><span class="lang-en">Sections</span></h4>
+      <ul>
+        <li><a href="/sobre.html"><span class="lang-es">Sobre mí</span><span class="lang-en">About</span></a></li>
+        <li><a href="/atencion.html"><span class="lang-es">Atención</span><span class="lang-en">Care</span></a></li>
+        <li><a href="/faq.html">FAQ</a></li>
+        <li><a href="/contacto.html"><span class="lang-es">Contacto</span><span class="lang-en">Contact</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="inner">
+      <span>© <span class="anio">2026</span> Ariadna Echavarría Rodríguez</span>
+    <!--
+      <span class="footer-legal">
+        <span class="lang-es">Aviso legal</span><span class="lang-en">Legal notice</span>
+        <span class="lang-es">Privacidad</span><span class="lang-en">Privacy</span>
+      </span>
+    -->
+    </div>
+  </div>
+</footer>
+
+<script>
+function setLang(lang){
+  document.body.classList.toggle('en', lang === 'en');
+  document.documentElement.lang = lang;
+  var es = document.getElementById('btn-es'), en = document.getElementById('btn-en');
+  if(es) es.classList.toggle('active', lang === 'es');
+  if(en) en.classList.toggle('active', lang === 'en');
+  try{ localStorage.setItem('lang', lang); }catch(e){}
+}
+function toggleTheme(){
+  var r = document.documentElement, claro = r.dataset.theme !== 'light';
+  if(claro) r.dataset.theme = 'light'; else delete r.dataset.theme;
+  try{ localStorage.setItem('tema', claro ? 'claro' : 'oscuro'); }catch(e){}
+}
+function toggleNav(btn){
+  var n = document.getElementById('navlinks');
+  var open = n.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+function closeNav(){
+  var n = document.getElementById('navlinks'); if(n) n.classList.remove('open');
+  var t = document.querySelector('.navtoggle'); if(t) t.setAttribute('aria-expanded','false');
+}
+(function(){
+  var l = 'es';
+  try{ l = localStorage.getItem('lang') || 'es'; }catch(e){}
+  setLang(l);
+  var anio = document.querySelector('.anio'); if(anio) anio.textContent = new Date().getFullYear();
+})();
+
+</script>
+</body>
+</html>

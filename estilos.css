@@ -11,15 +11,15 @@
 @font-face{ font-family:"DM Sans"; font-style:normal; font-weight:400 600; font-display:swap; src:url("fonts/dm-sans.woff2") format("woff2"); }
 @font-face{ font-family:"Spline Sans Mono"; font-style:normal; font-weight:400 500; font-display:swap; src:url("fonts/spline-sans-mono.woff2") format("woff2"); }
 
-/* Modo oscuro (por defecto) */
+/* Modo oscuro (por defecto): carbón cálido con camel */
 :root{
   color-scheme:dark;
-  --bg:#131412; --s1:#1b1c1a; --s2:#1f201e; --s3:#292a28;
-  --ink:#e4e2df; --muted:#c4c8bf; --soft:#a9ada4;
-  --accent:#b8ccb1; --on-accent:#243521; --accent-hover:#c8dac1;
-  --tint:#2c3429; --tint-line:#444841;
-  --line:#444841; --line-soft:rgba(196,200,191,.14);
-  --nav-bg:rgba(19,20,18,.95);
+  --bg:#161513; --s1:#1e1c19; --s2:#24221e; --s3:#2d2a26;
+  --ink:#efeae2; --muted:#c9c1b6; --soft:#a89f94;
+  --accent:#d2bfa8; --on-accent:#161513; --accent-hover:#ddcdb9;
+  --tint:#2a251f; --tint-line:#4a433a;
+  --line:#4a443d; --line-soft:rgba(239,234,226,.12);
+  --nav-bg:rgba(22,21,19,.95);
   --photo-filter:brightness(.94);
   --serif:"Crimson Pro",Georgia,"Times New Roman",serif;
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;

@@ -154,8 +154,8 @@ strong{ font-weight:600; color:var(--ink); }
 
 /* ---------- Sobre mí ---------- */
 .photo-about{
-  display:block; width:180px; height:auto; aspect-ratio:3 / 4;
-  object-fit:cover; object-position:38% 20%; border-radius:6px;
+  display:block; width:100%; height:auto; aspect-ratio:4 / 3;
+  object-fit:cover; object-position:55% 40%; border-radius:6px;
   filter:var(--photo-filter); background:var(--card); margin-bottom:2rem;
 }
 .sobre-areas{ margin-top:2.6rem; padding-top:.2rem; border-top:1px solid var(--line); }
@@ -274,7 +274,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible{ outline:2px solid 
 
   /* Sobre mí */
   main.sobre{ display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:clamp(3rem,6vw,5.5rem); align-items:start; }
-  .photo-about{ width:220px; }
   .sobre-areas{ margin-top:0; padding:0 0 0 clamp(2rem,4vw,3rem); border-top:0; border-left:1px solid var(--line); }
   .sobre-areas h2{ margin-top:0; }
   .sobre-areas > div{ margin-bottom:0 !important; }

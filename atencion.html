@@ -13,10 +13,9 @@
 <body id="top">
 <header class="nav">
   <a class="brand" href="index.html">Ariadna Echavarría Rodríguez</a>
-  <button class="navtoggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleNav(this)"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav class="navlinks" id="navlinks">
     <a href="sobre.html"><span class="lang-es">Sobre mí</span><span class="lang-en">About</span></a>
-    <a href="atencion.html"><span class="lang-es">Atención</span><span class="lang-en">Care</span></a>
+    <a href="atencion.html" aria-current="page"><span class="lang-es">Atención</span><span class="lang-en">Care</span></a>
     <a href="faq.html">FAQ</a>
     <a href="contacto.html"><span class="lang-es">Contacto</span><span class="lang-en">Contact</span></a>
     <a class="nav-cta btn" href="citas.html"><span class="lang-es">Solicitar cita</span><span class="lang-en">Book now</span></a>
@@ -24,147 +23,110 @@
       <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
       <button id="btn-en" onclick="setLang('en')">EN</button>
     </span>
-    <button class="themetoggle" onclick="toggleTheme()" aria-label="Modo claro / oscuro" title="Modo claro / oscuro"><span class="icon-sol"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></span><span class="icon-luna"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span></button>
   </nav>
+  <div class="nav-tools">
+    <button class="themetoggle" onclick="toggleTheme()" aria-label="Modo claro / oscuro" title="Modo claro / oscuro"><span class="icon-sol"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></span><span class="icon-luna"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span></button>
+    <button class="navtoggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleNav(this)"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
 </header>
-<main class="wrap page tarjetas">
-  <h1 class="page-title"><span class="lang-es">Atención</span><span class="lang-en">Care</span></h1>
+<main class="page">
+  <div class="page-head">
+    <span class="eyebrow"><span class="lang-es">Consultas e informes</span><span class="lang-en">Appointments and reports</span></span>
+    <h1 class="page-title"><span class="lang-es">Atención</span><span class="lang-en">Care</span></h1>
+  </div>
 
   <!-- Aviso de vacaciones: se oculta solo a partir del 6/1/2027 -->
-  <div class="aviso" data-hasta="2027-01-06T00:00:00+01:00">
-    <span class="lang-es">Del 18 de diciembre al 5 de enero no hay consultas por vacaciones. Se puede reservar igualmente para fechas a partir del 6 de enero.</span>
-    <span class="lang-en">There are no appointments from 18 December to 5 January due to holidays. You can still book for dates from 6 January onwards.</span>
-  </div>
+  <div class="aviso" data-hasta="2027-01-06T00:00:00+01:00"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><div><span class="lang-es">Del 18 de diciembre al 5 de enero no hay consultas por vacaciones. Se puede reservar igualmente para fechas a partir del 6 de enero.</span><span class="lang-en">There are no appointments from 18 December to 5 January due to holidays. You can still book for dates from 6 January onwards.</span></div></div>
 
-  <div class="block" id="primera">
-    <h3 class="con-precio"><span class="lang-es">Primera consulta</span><span class="lang-en">First appointment</span><span class="precio"><span class="lang-es">139 €</span><span class="lang-en">€139</span></span></h3>
-    <p style="color:var(--muted); font-size:.93rem;"><span class="lang-es">Para quienes consultan por primera vez o no han tenido consulta en los últimos 3 meses.</span><span class="lang-en">For those consulting for the first time or who haven't had an appointment in the last 3 months.</span></p>
-    <p class="lang-es">La primera consulta es el punto de partida de la evaluación.</p>
-    <p class="lang-en">The first appointment is the starting point of the assessment.</p>
-    <p class="lang-es">El objetivo es explorar sin prisas qué está pasando. Muchos síntomas se solapan entre sí y lo que parece un problema puede tener varias explicaciones posibles.</p>
-    <p class="lang-en">The aim is to take the time to understand what's going on. Many symptoms overlap and what appears to be one problem can have several possible explanations.</p>
-    <p class="lang-es">Para eso utilizo entrevistas clínicas, cuestionarios validados y, cuando es necesario, se deriva a otros especialistas.</p>
-    <p class="lang-en">To do this, I use clinical interviews and validated questionnaires, and refer to other specialists when needed.</p>
-    <p class="lang-es">Habitualmente la evaluación se completa en una o dos consultas, aunque a veces requiere algún encuentro más. Las sesiones adicionales se coordinan como consultas de seguimiento.</p>
-    <p class="lang-en">Usually the assessment is completed in one or two appointments, although it sometimes requires an additional session. Additional sessions are coordinated as follow-up appointments.</p>
-    <p style="color:var(--muted); font-size:.93rem;"><span class="lang-es">Duración: hasta 1 h 30.</span><span class="lang-en">Duration: up to 1 h 30.</span></p>
+  <div class="grid2">
+    <div class="tcard" id="primera">
+      <div class="tcard-head">
+        <div><span class="eyebrow"><span class="lang-es">Hasta 1 h 30 - Online</span><span class="lang-en">Up to 1 h 30 - Online</span></span><h3><span class="lang-es">Primera consulta</span><span class="lang-en">First appointment</span></h3></div>
+        <span class="precio"><span class="lang-es">139 €</span><span class="lang-en">€139</span></span>
+      </div>
+      <p class="lang-es">Para quienes consultan por primera vez o no han tenido consulta en los últimos 3 meses.</p>
+      <p class="lang-en">For those consulting for the first time or who haven't had an appointment in the last 3 months.</p>
+      <p class="lang-es">Es el punto de partida para explorar sin prisas qué está pasando y entender las distintas explicaciones posibles.</p>
+      <p class="lang-en">It is the starting point to explore, without rushing, what is going on and understand the different possible explanations.</p>
+      <p class="lang-es">Utilizo entrevistas clínicas y cuestionarios validados; habitualmente la evaluación se completa en una o dos consultas y, cuando hace falta, se deriva a otros especialistas.</p>
+      <p class="lang-en">I use clinical interviews and validated questionnaires; the assessment is usually completed in one or two appointments and, when needed, I refer to other specialists.</p>
+      <div class="btnrow"><a class="btn" href="https://calendar.app.google/4Lx7u4v7dCSgoKk88" target="_blank" rel="noopener"><span class="lang-es">Reservar primera consulta</span><span class="lang-en">Book first appointment</span><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
 
-    <div class="btnrow">
-      <a class="btn" href="https://calendar.app.google/4Lx7u4v7dCSgoKk88" target="_blank" rel="noopener"><span class="lang-es">Reservar primera consulta</span><span class="lang-en">Book first appointment</span></a>
+    <div class="tcard" id="seguimiento">
+      <div class="tcard-head">
+        <div><span class="eyebrow"><span class="lang-es">45 min aprox. - Online</span><span class="lang-en">Approx. 45 min - Online</span></span><h3><span class="lang-es">Citas de seguimiento</span><span class="lang-en">Follow-up appointments</span></h3></div>
+        <span class="precio"><span class="lang-es">92 €</span><span class="lang-en">€92</span></span>
+      </div>
+      <p class="lang-es">La frecuencia se ajusta a cada persona. Generalmente se propone una sesión mensual para un seguimiento adecuado.</p>
+      <p class="lang-en">The frequency is tailored to each person. A monthly session is generally recommended for steady follow-up.</p>
+      <p class="lang-es">Es el espacio para revisar la evolución, ajustar el tratamiento cuando haga falta y acompañar el proceso en el tiempo.</p>
+      <p class="lang-en">It is the space to review how you are doing, adjust treatment when needed and support the process over time.</p>
+      <p class="lang-es">Si pasan más de 3 meses sin consulta, la siguiente vuelve a ser una primera consulta.</p>
+      <p class="lang-en">If more than 3 months pass without an appointment, the next one is a first appointment again.</p>
+      <div class="btnrow"><a class="btn-outline" href="https://calendar.app.google/CicKDjGdAXctFSWYA" target="_blank" rel="noopener"><span class="lang-es">Reservar seguimiento</span><span class="lang-en">Book follow-up</span><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+
+    <div class="tcard" id="puntual" style="grid-column:1 / -1;">
+      <div class="tcard-head">
+        <div><span class="eyebrow"><span class="lang-es">20 min aprox. - Entre sesiones</span><span class="lang-en">Approx. 20 min</span></span><h3><span class="lang-es">Consulta puntual</span><span class="lang-en">One-off consultation</span></h3></div>
+        <span class="precio"><span class="lang-es">46 €</span><span class="lang-en">€46</span></span>
+      </div>
+      <p class="lang-es">Para consultar algo puntual entre una sesión de seguimiento y la siguiente. No reemplaza al seguimiento. Se solicita por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a>: habilito horarios y envío el enlace para elegir el que mejor convenga.</p>
+      <p class="lang-en">To ask about something specific between one follow-up session and the next. It does not replace follow-up. Request it via <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:info@ariechavarria.com">email</a>: I will open up some times and send you the link so you can choose the one that suits you best.</p>
     </div>
   </div>
 
-  <div class="block" id="seguimiento">
-    <h3 class="con-precio"><span class="lang-es">Citas de seguimiento</span><span class="lang-en">Follow-up appointments</span><span class="precio"><span class="lang-es">92 €</span><span class="lang-en">€92</span></span></h3>
-    <p class="lang-es">La frecuencia se ajusta a cada persona. Generalmente se propone una sesión mensual para un seguimiento adecuado.</p>
-    <p class="lang-en">The frequency is tailored to each person. Generally one monthly session is proposed for proper follow-up.</p>
-    <p class="lang-es">Es el espacio para revisar cómo vas, ajustar el tratamiento cuando haga falta y acompañar el proceso en el tiempo.</p>
-    <p class="lang-en">It's the space to review how you're doing, adjust treatment when needed and support the process over time.</p>
-    <p class="lang-es">Si pasan más de 3 meses sin consulta, la siguiente vuelve a ser una primera consulta.</p>
-    <p class="lang-en">If more than 3 months pass without an appointment, the next one is a first appointment again.</p>
-    <p style="color:var(--muted); font-size:.93rem;"><span class="lang-es">Duración aproximada: 45 minutos.</span><span class="lang-en">Approximate duration: 45 minutes.</span></p>
-    <div class="btnrow">
-      <a class="btn-outline" href="https://calendar.app.google/CicKDjGdAXctFSWYA" target="_blank" rel="noopener"><span class="lang-es">Reservar seguimiento</span><span class="lang-en">Book follow-up</span></a>
+  <h2 id="evaluacion" class="block"><span class="lang-es">Evaluación diagnóstica</span><span class="lang-en">Diagnostic assessment</span></h2>
+  <!-- El aviso se oculta solo a partir del 11/1/2027 (ver script al final) -->
+  <div class="aviso" data-hasta="2027-01-11T00:00:00+01:00"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><div><span class="lang-es">Las citas de evaluación volverán a estar disponibles a partir del 11 de enero de 2027.</span><span class="lang-en">Assessment appointments will be available again from 11 January 2027.</span></div></div>
+  <p class="lang-es seccion-lead">Cuando hace falta una valoración más profunda que la de una consulta habitual, propongo una evaluación en dos pasos. <strong>Solo se ofrece a pacientes que ya consultan conmigo</strong>: después de una primera consulta o durante el seguimiento. Si es lo indicado, explico cómo reservar. Cada paso se paga al reservarlo.</p>
+      <p class="lang-en seccion-lead">When a more in-depth assessment is needed than a regular appointment allows, I offer a two-step assessment. <strong>It is only offered to patients already under my care</strong>: after a first appointment or during follow-up. If it's the right option for you, I'll explain how to book. Each step is paid when booked.</p>
+  <div class="grid3">
+    <div class="tcard">
+        <div class="tcard-head"><h3><span class="lang-es">1. Evaluación</span><span class="lang-en">1. Assessment</span></h3><span class="precio"><span class="lang-es">180 €</span><span class="lang-en">€180</span></span></div>
+        <p><span class="lang-es">Antes de la sesión, preparo la evaluación (30 minutos de trabajo previo). Luego se hace la sesión de evaluación, de 1 h 30.</span><span class="lang-en">Before the session, I prepare the assessment (30 minutes of work beforehand). Then we have the assessment session, lasting 1 h 30.</span></p>
+      </div>
+    <div class="tcard">
+        <div class="tcard-head"><h3><span class="lang-es">2. Devolución y plan</span><span class="lang-en">2. Feedback and plan</span></h3><span class="precio"><span class="lang-es">180 €</span><span class="lang-en">€180</span></span></div>
+        <p><span class="lang-es">Después de la evaluación, analizo e integro toda la información (1 h de trabajo previo). Luego, en una sesión de 1 h, explico los resultados y propongo un plan u orientación.</span><span class="lang-en">After the assessment, I analyse and bring together all the information (1 hour of work beforehand). Then, in a 1-hour session, I explain the results and propose a plan or guidance.</span></p>
+      </div>
+    <div class="tcard">
+        <div class="tcard-head"><h3><span class="lang-es">Sesiones adicionales</span><span class="lang-en">Additional sessions</span></h3><span class="eyebrow"><span class="lang-es">Incluidas</span><span class="lang-en">Included</span></span></div>
+        <p><span class="lang-es">Si la evaluación necesita más tiempo, las sesiones extra no tienen costo. Ofrezco horarios durante el mes siguiente; si ninguno resulta posible, se coordina más adelante.</span><span class="lang-en">If the assessment needs more time, extra sessions are free of charge. I'll offer you times during the following month; if none work for you, we'll arrange it later.</span></p>
+      </div>
+  </div>
+
+  <h2><span class="lang-es">Informes</span><span class="lang-en">Medical reports</span></h2>
+  <div class="grid2">
+    <div class="tcard">
+      <div class="tcard-head"><div><span class="eyebrow"><span class="lang-es">48 hs hábiles</span><span class="lang-en">48 business hours</span></span><h3><span class="lang-es">Informe breve</span><span class="lang-en">Brief report</span></h3></div><span class="precio"><span class="lang-es">37 €</span><span class="lang-en">€37</span></span></div>
+      <p class="lang-es">Resumen conciso del proceso para usos puntuales: bajas, trámites médicos o administrativos. Recoge los datos esenciales sin desarrollar el contenido de las sesiones.</p>
+      <p class="lang-en">A concise summary for specific needs: sick leave, medical or administrative procedures. Covers the essential information without detailing session content.</p>
+      <div class="btnrow"><a class="btn-outline" href="https://buy.stripe.com/14AbJ1ei7dXXfq7aWb4ZG08" target="_blank" rel="noopener"><span class="lang-es">Solicitar informe breve</span><span class="lang-en">Request brief report</span></a></div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-head"><div><span class="eyebrow"><span class="lang-es">7 días hábiles</span><span class="lang-en">7 business days</span></span><h3><span class="lang-es">Informe detallado</span><span class="lang-en">Detailed report</span></h3></div><span class="precio"><span class="lang-es">107 €</span><span class="lang-en">€107</span></span></div>
+      <p class="lang-es">Un informe clínico completo sobre el proceso terapéutico: historia, evolución y situación actual. No es una valoración pericial.</p>
+      <p class="lang-en">A full clinical report covering your therapeutic process: history, progress, and current situation. It is not a legal or expert assessment.</p>
+      <div class="btnrow"><a class="btn-outline" href="https://buy.stripe.com/eVqeVd2zp3jjb9R6FV4ZG07" target="_blank" rel="noopener"><span class="lang-es">Solicitar informe detallado</span><span class="lang-en">Request detailed report</span></a></div>
     </div>
   </div>
 
-  <div class="block ancho" id="puntual">
-    <h3 class="con-precio"><span class="lang-es">Consulta puntual</span><span class="lang-en">One-off consultation</span><span class="precio"><span class="lang-es">46 €</span><span class="lang-en">€46</span></span></h3>
-    <p class="lang-es">Para consultar algo puntual entre una sesión de seguimiento y la siguiente. No reemplaza al seguimiento.</p>
-    <p class="lang-en">If you need to ask about something specific between one follow-up session and the next. It does not replace follow-up appointments.</p>
-    <p class="lang-es">Se solicita por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a>: te habilito horarios y te envío el enlace para que elijas el que mejor te venga.</p>
-    <p class="lang-en">Request it via <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:info@ariechavarria.com">email</a>: I'll open up some times and send you the link so you can choose the one that suits you best.</p>
-    <p style="color:var(--muted); font-size:.93rem;"><span class="lang-es">Duración aproximada: 20 minutos.</span><span class="lang-en">Approximate duration: 20 minutes.</span></p>
-  </div>
-
-  <div class="block ancho" id="evaluacion" style="scroll-margin-top:80px;">
-    <h3><span class="lang-es">Evaluación diagnóstica</span><span class="lang-en">Diagnostic assessment</span></h3>
-    <!-- El aviso se oculta solo a partir del 11/1/2027 (ver script al final) -->
-    <div class="aviso" data-hasta="2027-01-11T00:00:00+01:00">
-      <span class="lang-es">Las citas de evaluación volverán a estar disponibles a partir del 11 de enero de 2027.</span>
-      <span class="lang-en">Assessment appointments will be available again from 11 January 2027.</span>
+  <div class="grid2" style="margin-top:20px;">
+    <div class="tcard">
+      <h3><span class="lang-es">Recetas</span><span class="lang-en">Prescriptions</span></h3>
+      <p class="lang-es">Las recetas se gestionan durante las consultas. En cada sesión se calcula la medicación hasta la próxima cita, por eso conviene reservar con anticipación. Una vez emitida la receta, hay 10 días naturales para retirar la medicación en farmacia. Para mayor comodidad se puede usar la <a href="https://rempe.es/pacientes/" target="_blank" rel="noopener">app Rempe</a>.</p>
+      <p class="lang-en">Prescriptions are managed during consultations. In each session we work out enough medication to last until the next appointment, so it's best to book in advance. Once the prescription is issued, you have 10 days to pick up the medication at the pharmacy. For your convenience, you can download the <a href='https://rempe.es/pacientes/' target="_blank" rel="noopener">Rempe app</a>.</p>
     </div>
-    <p class="lang-es">Cuando hace falta una valoración más profunda que la de una consulta habitual, propongo una evaluación en dos pasos. <strong>Solo se ofrece a pacientes que ya consultan conmigo</strong>: después de una primera consulta o durante el seguimiento. Si es lo indicado, te explico cómo reservar. Cada paso se paga al reservarlo.</p>
-    <p class="lang-en">When a more in-depth assessment is needed than a regular appointment allows, I offer a two-step assessment. <strong>It is only offered to patients already under my care</strong>: after a first appointment or during follow-up. If it's the right option for you, I'll explain how to book. Each step is paid when booked.</p>
-
-    <ul class="report-list" style="border-bottom: none;">
-      <li style="display:block; padding:1rem 0; border-top: none; border-bottom: none;">
-        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:.5rem;">
-          <span class="rname"><span class="lang-es">1. Evaluación</span><span class="lang-en">1. Assessment</span></span>
-          <span class="rmeta"><span class="lang-es">180 €</span><span class="lang-en">€180</span></span>
-        </div>
-        <p class="lang-es" style="font-size:.93rem; color:var(--muted); margin:0;">Antes de la sesión, preparo la evaluación (30 minutos de trabajo previo). Luego hacemos la sesión de evaluación, de 1 h 30.</p>
-        <p class="lang-en" style="font-size:.93rem; color:var(--muted); margin:0;">Before the session, I prepare the assessment (30 minutes of work beforehand). Then we have the assessment session, lasting 1 h 30.</p>
-      </li>
-      <li style="display:block; padding:1rem 0; border-top: 1px solid var(--line); border-bottom: none;">
-        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:.5rem;">
-          <span class="rname"><span class="lang-es">2. Devolución y plan</span><span class="lang-en">2. Feedback and plan</span></span>
-          <span class="rmeta"><span class="lang-es">180 €</span><span class="lang-en">€180</span></span>
-        </div>
-        <p class="lang-es" style="font-size:.93rem; color:var(--muted); margin:0;">Después de la evaluación, analizo e integro toda la información (1 h de trabajo previo). Luego, en una sesión de 1 h, te explico los resultados y te propongo un plan u orientación.</p>
-        <p class="lang-en" style="font-size:.93rem; color:var(--muted); margin:0;">After the assessment, I analyse and bring together all the information (1 hour of work beforehand). Then, in a 1-hour session, I explain the results and propose a plan or guidance.</p>
-      </li>
-      <li style="display:block; padding:1rem 0; border-top: 1px solid var(--line); border-bottom: none;">
-        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:.5rem;">
-          <span class="rname"><span class="lang-es">Sesiones adicionales</span><span class="lang-en">Additional sessions</span></span>
-          <span class="rmeta"><span class="lang-es">Incluidas</span><span class="lang-en">Included</span></span>
-        </div>
-        <p class="lang-es" style="font-size:.93rem; color:var(--muted); margin:0;">Si la evaluación necesita más tiempo, las sesiones extra no tienen costo. Te ofrezco horarios durante el mes siguiente; si ninguno te va bien, lo coordinamos más adelante.</p>
-        <p class="lang-en" style="font-size:.93rem; color:var(--muted); margin:0;">If the assessment needs more time, extra sessions are free of charge. I'll offer you times during the following month; if none work for you, we'll arrange it later.</p>
-      </li>
-    </ul>
+    <div class="tcard">
+      <h3><span class="lang-es">Modificaciones y cancelaciones</span><span class="lang-en">Modifications and cancellations</span></h3>
+      <p class="lang-es">Para cambiar la fecha de la cita, basta con escribirme por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a> con al menos 48 horas hábiles de antelación (no cuentan fines de semana, festivos ni mis vacaciones): el pago se traslada a la nueva cita, sin costo. Si la cita se cancela, o se cambia o cancela directamente desde Google Calendar, devuelvo lo pagado menos la comisión de Stripe, que no se recupera. Pasado ese plazo, la sesión se cobra entera.</p>
+      <p class="lang-en">You can reschedule your appointment by messaging me via <a href='https://wa.me/34623976730' target="_blank" rel="noopener">WhatsApp</a> or <a href='mailto:info@ariechavarria.com'>email</a> at least 48 business hours in advance (weekends, public holidays and my holiday periods don't count): your payment transfers to the new appointment at no cost. If you cancel, or if you reschedule or cancel on your own through Google Calendar, the amount paid is refunded minus Stripe's processing fee, which is non-recoverable. After that deadline, the full session is charged.</p>
+    </div>
   </div>
 
-  <div class="block ancho">
-  <h3><span class="lang-es">Informes</span><span class="lang-en">Medical reports</span></h3>
-  <ul class="report-list" style="border-bottom: none;">
-    <li style="display:block; padding:1rem 0; border-top: none; border-bottom: none;">
-      <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:.5rem;">
-        <span class="rname">
-          <span class="lang-es">Informe breve <span style="font-weight:400; color:var(--muted); font-size:.88rem;">(48 hs hábiles)</span></span>
-          <span class="lang-en">Brief report <span style="font-weight:400; color:var(--muted); font-size:.88rem;">(48 business hours)</span></span>
-        </span>
-        <span class="rmeta"><span class="lang-es">37 €</span><span class="lang-en">€37</span></span>
-      </div>
-      <p class="lang-es" style="font-size:.93rem; color:var(--muted); margin:0 0 .85rem 0;">Resumen conciso del proceso para usos puntuales: bajas, trámites médicos o administrativos. Recoge los datos esenciales sin desarrollar el contenido de las sesiones.</p>
-      <p class="lang-en" style="font-size:.93rem; color:var(--muted); margin:0 0 .85rem 0;">A concise summary for specific needs: sick leave, medical or administrative procedures. Covers the essential information without detailing session content.</p>
-      <div class="btnrow">
-        <a class="btn-outline" href="https://buy.stripe.com/14AbJ1ei7dXXfq7aWb4ZG08" target="_blank" rel="noopener"><span class="lang-es">Solicitar informe breve</span><span class="lang-en">Request brief report</span></a>
-      </div>
-    </li>
-    <li style="display:block; padding:1rem 0; border-top: 1px solid var(--line); border-bottom: none;">
-      <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:.5rem;">
-        <span class="rname">
-          <span class="lang-es">Informe detallado <span style="font-weight:400; color:var(--muted); font-size:.88rem;">(7 días hábiles)</span></span>
-          <span class="lang-en">Detailed report <span style="font-weight:400; color:var(--muted); font-size:.88rem;">(7 business days)</span></span>
-        </span>
-        <span class="rmeta"><span class="lang-es">107 €</span><span class="lang-en">€107</span></span>
-      </div>
-      <p class="lang-es" style="font-size:.93rem; color:var(--muted); margin:0 0 .85rem 0;">Un informe clínico completo sobre tu proceso terapéutico: historia, evolución y situación actual. No es una valoración pericial.</p>
-      <p class="lang-en" style="font-size:.93rem; color:var(--muted); margin:0 0 .85rem 0;">A full clinical report covering your therapeutic process: history, progress, and current situation. It is not a legal or expert assessment.</p>
-      <div class="btnrow">
-        <a class="btn-outline" href="https://buy.stripe.com/eVqeVd2zp3jjb9R6FV4ZG07" target="_blank" rel="noopener"><span class="lang-es">Solicitar informe detallado</span><span class="lang-en">Request detailed report</span></a>
-      </div>
-    </li>
-  </ul>
-</div>
-
-  <div class="block">
-    <h3><span class="lang-es">Recetas</span><span class="lang-en">Prescriptions</span></h3>
-    <p class="lang-es">Las recetas se gestionan durante las consultas. En cada sesión se calcula la medicación hasta la próxima cita, por eso conviene reservar con anticipación. Una vez emitida la receta, hay 10 días naturales para retirar la medicación en farmacia. Para mayor comodidad se puede usar la <a href="https://rempe.es/pacientes/" target="_blank" rel="noopener">app Rempe</a>.</p>
-    <p class="lang-en">Prescriptions are managed during consultations. In each session we work out enough medication to last until the next appointment, so it's best to book in advance. Once the prescription is issued, you have 10 days to pick up the medication at the pharmacy. For your convenience, you can download the <a href="https://rempe.es/pacientes/" target="_blank" rel="noopener">Rempe app</a>.</p>
-  </div>
-
-  <div class="block">
-    <h3><span class="lang-es">Modificaciones y cancelaciones</span><span class="lang-en">Modifications and cancellations</span></h3>
-    <p class="lang-es">Para cambiar la fecha de la cita, basta con escribirme por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a> con al menos 48 horas hábiles de antelación (no cuentan fines de semana, festivos ni mis vacaciones): el pago se traslada a la nueva cita, sin costo. Si la cita se cancela, o se cambia o cancela directamente desde Google Calendar, devuelvo lo pagado menos la comisión de Stripe, que no se recupera. Pasado ese plazo, la sesión se cobra entera.</p>
-    <p class="lang-en">You can reschedule your appointment by messaging me via <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:info@ariechavarria.com">email</a> at least 48 business hours in advance (weekends, public holidays and my holiday periods don't count): your payment transfers to the new appointment at no cost. If you cancel, or if you reschedule or cancel on your own through Google Calendar, the amount paid is refunded minus Stripe's processing fee, which is non-recoverable. After that deadline, the full session is charged.</p>
-  </div>
-  
-  <p class="note">
-    <span class="lang-es">Las consultas se pagan al reservar la cita.</span>
-    <span class="lang-en">Appointments are paid when booked.</span>
-  </p>
+  <p class="note"><span class="lang-es">Las consultas se pagan al reservar la cita.</span><span class="lang-en">Appointments are paid when booked.</span></p>
 </main>
 <footer class="site-footer">
   <div class="footer-top">
@@ -172,17 +134,17 @@
       <div class="fname">Ariadna Echavarría Rodríguez</div>
       <p><span class="lang-es">Médica especialista en psiquiatría de adultos</span><span class="lang-en">Medical doctor specialized in adult psychiatry</span></p>
       <p><span class="lang-es">Atención online</span><span class="lang-en">Online care</span></p>
-      <p class="pie-urgencias"><span class="lang-es">No atiendo urgencias. Si hay riesgo, el 112 y el 024 atienden las 24 horas.</span><span class="lang-en">I don't provide emergency care. If you are at risk, call 112 or 024 (Spain).</span></p>
+      <p class="pie-urgencias"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span class="lang-es">No atiendo urgencias. Si hay riesgo, el <b>112</b> y el <b>024</b> atienden las 24 horas.</span><span class="lang-en">I don't provide emergency care. If you are at risk, call <b>112</b> or <b>024</b> (Spain).</span></p>
     </div>
     <div class="footer-col">
       <h4><span class="lang-es">Contacto</span><span class="lang-en">Contact</span></h4>
       <ul>
         <li><a href="https://wa.me/34623976730" target="_blank" rel="noopener">+34 623 97 67 30</a></li>
         <li><a href="mailto:info@ariechavarria.com">info@ariechavarria.com</a></li>
-        <li><a href="citas.html"><span class="lang-es">Solicitar cita</span><span class="lang-en">Book an appointment</span></a></li>
+        <li><a class="destacado" href="citas.html"><span class="lang-es">Solicitar cita</span><span class="lang-en">Book an appointment</span></a></li>
       </ul>
     </div>
-    <div class="footer-col">
+    <div class="footer-col secciones">
       <h4><span class="lang-es">Secciones</span><span class="lang-en">Sections</span></h4>
       <ul>
         <li><a href="sobre.html"><span class="lang-es">Sobre mí</span><span class="lang-en">About</span></a></li>

@@ -13,53 +13,64 @@
 <body id="top">
 <header class="nav">
   <a class="brand" href="index.html">Ariadna Echavarría Rodríguez</a>
-  <button class="navtoggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleNav(this)"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav class="navlinks" id="navlinks">
     <a href="sobre.html"><span class="lang-es">Sobre mí</span><span class="lang-en">About</span></a>
     <a href="atencion.html"><span class="lang-es">Atención</span><span class="lang-en">Care</span></a>
-    <a href="faq.html">FAQ</a>
+    <a href="faq.html" aria-current="page">FAQ</a>
     <a href="contacto.html"><span class="lang-es">Contacto</span><span class="lang-en">Contact</span></a>
     <a class="nav-cta btn" href="citas.html"><span class="lang-es">Solicitar cita</span><span class="lang-en">Book now</span></a>
     <span class="langswitch" role="group" aria-label="Idioma / Language">
       <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
       <button id="btn-en" onclick="setLang('en')">EN</button>
     </span>
-    <button class="themetoggle" onclick="toggleTheme()" aria-label="Modo claro / oscuro" title="Modo claro / oscuro"><span class="icon-sol"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></span><span class="icon-luna"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span></button>
   </nav>
+  <div class="nav-tools">
+    <button class="themetoggle" onclick="toggleTheme()" aria-label="Modo claro / oscuro" title="Modo claro / oscuro"><span class="icon-sol"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></span><span class="icon-luna"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span></button>
+    <button class="navtoggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleNav(this)"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
 </header>
-<main class="wrap page faq">
-  <h1 class="page-title"><span class="lang-es">Preguntas frecuentes</span><span class="lang-en">FAQ</span></h1>
+<main class="page faq">
+  <div class="page-head">
+    <span class="eyebrow"><span class="lang-es">Dudas habituales antes de consultar</span><span class="lang-en">Common questions before booking</span></span>
+    <h1 class="page-title"><span class="lang-es">Preguntas frecuentes</span><span class="lang-en">FAQ</span></h1>
+    <p class="lead"><span class="lang-es">Respuestas claras sobre los motivos de consulta, las videoconsultas y el seguimiento.</span><span class="lang-en">Clear answers on what I treat, how online appointments work, and follow-up care.</span></p>
+  </div>
 
+  <div class="faq-cuerpo">
   <div class="faq-lista">
+    <details id="motivos"><summary><span class="lang-es">¿Qué motivos de consulta se atienden?</span><span class="lang-en">What do you treat?</span></summary>
+      <p class="lang-es">Atiendo adultos en áreas como trastornos del estado de ánimo (depresión, trastorno bipolar, distimia, duelo complicado), ansiedad (ansiedad generalizada, pánico, ansiedad social, fobias), trastornos de la conducta alimentaria (TCA), trauma (TEPT, estrés agudo, trastorno de adaptación), TOC y relacionados (TOC, tricotilomanía), TDAH en adultos, trastornos de personalidad e insomnio.</p>
+      <p class="lang-en">I see adults in areas such as mood disorders (depression, bipolar disorder, dysthymia, complicated grief), anxiety (generalized anxiety, panic, social anxiety, phobias), eating disorders, trauma (PTSD, acute stress, adjustment disorder), OCD and related conditions (OCD, trichotillomania), adult ADHD, personality disorders and insomnia.</p>
+      <p class="lang-es">Si una situación no aparece en la lista o hay dudas sobre si la consulta encaja, se puede valorar en una primera consulta.</p>
+      <p class="lang-en">If your situation isn't listed or you're unsure whether it fits, we can look at it in a first appointment.</p></details>
+
     <details><summary><span class="lang-es">¿Hay atención presencial?</span><span class="lang-en">Do you see patients in person?</span></summary>
       <p class="lang-es">No. La atención es exclusivamente online, por videoconsulta.</p>
       <p class="lang-en">No. All care is provided online, by video consultation.</p></details>
 
-    <details><summary><span class="lang-es">¿Cuánto dura la primera consulta?</span><span class="lang-en">How long is the first appointment?</span></summary>
-      <p class="lang-es">Hasta 1 h 30. Habitualmente se completa en una sola sesión, aunque en algunos casos puede requerir encuentros adicionales.</p>
-      <p class="lang-en">Up to 1 h 30. Usually it is completed in a single session, although in some cases it may require additional sessions.</p></details>
+    <details><summary><span class="lang-es">¿Cómo es la primera consulta y cuánto dura?</span><span class="lang-en">What is the first appointment like and how long is it?</span></summary>
+      <p class="lang-es">Dura hasta 1 h 30 por videollamada. Es un espacio tranquilo para conocer la historia de la persona, entender qué está ocurriendo hoy y definir juntos un plan inicial.</p>
+      <p class="lang-en">It lasts up to 1 h 30 by video call. It is a calm space to hear your story, understand what is happening now and agree on an initial plan together.</p></details>
 
-    <details><summary><span class="lang-es">¿Cómo reservo una cita?</span><span class="lang-en">How do I book an appointment?</span></summary>
-      <p class="lang-es">Directamente desde la <a href="citas.html">página de reserva</a>. Una vez reservada me pondré en contacto contigo para que completes la información necesaria antes de la primera sesión. Si han pasado más de 3 meses desde tu última consulta, hay que reservar de nuevo una primera consulta.</p>
+    <details><summary><span class="lang-es">¿Cómo se reserva una cita?</span><span class="lang-en">How do I book an appointment?</span></summary>
+      <p class="lang-es">Directamente desde la <a href="citas.html">página de reserva</a>. Una vez reservada, me pondré en contacto para completar la información necesaria antes de la primera sesión. Si han pasado más de 3 meses desde la última consulta, hay que reservar de nuevo una primera consulta.</p>
       <p class="lang-en">Directly from <a href="citas.html">the booking page</a>. Once booked, I will get in touch with you to complete the necessary information before your first session. If more than 3 months have passed since your last appointment, you must book a first appointment again.</p></details>
 
-    <details><summary><span class="lang-es">¿Puedo cancelar o cambiar una cita?</span><span class="lang-en">Can I cancel or change an appointment?</span></summary>
-    <div class="lang-es">
-      <p>Sí. Para cambiar la fecha, basta con escribirme por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a> con al menos 48 horas hábiles de antelación (no cuentan fines de semana, festivos ni mis vacaciones): el pago se traslada a la nueva cita, sin costo. Si la cita se cancela, o se cambia o cancela directamente desde Google Calendar, devuelvo lo pagado menos la comisión de Stripe, que no se recupera.</p>
-      <p>Pasado ese plazo, la sesión se cobra entera.</p>
-    </div>
-    <div class="lang-en">
-      <p>Yes. To reschedule, message me via <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> or <a href="mailto:info@ariechavarria.com">email</a> at least 48 business hours in advance (weekends, public holidays and my holiday periods don't count): your payment transfers to the new appointment at no cost. If you cancel, or if you reschedule or cancel on your own through Google Calendar, the amount paid is refunded minus Stripe's processing fee, which is non-recoverable.</p>
-      <p>After that deadline, the full session is charged.</p>
-    </div></details>
+    <details><summary><span class="lang-es">¿Se puede cancelar o cambiar una cita?</span><span class="lang-en">Can I cancel or change an appointment?</span></summary>
+      <p class="lang-es">Sí. Para cambiar la fecha, basta con escribirme por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a> con al menos 48 horas hábiles de antelación (no cuentan fines de semana, festivos ni mis vacaciones): el pago se traslada a la nueva cita, sin costo. Si la cita se cancela, o se cambia o cancela directamente desde Google Calendar, devuelvo lo pagado menos la comisión de Stripe, que no se recupera. Pasado ese plazo, la sesión se cobra entera.</p>
+      <p class="lang-en">Yes. To reschedule, message me via <a href='https://wa.me/34623976730' target="_blank" rel="noopener">WhatsApp</a> or <a href='mailto:info@ariechavarria.com'>email</a> at least 48 business hours in advance (weekends, public holidays and my holiday periods don't count): your payment transfers to the new appointment at no cost. If you cancel, or if you reschedule or cancel on your own through Google Calendar, the amount paid is refunded minus Stripe's processing fee, which is non-recoverable. After that deadline, the full session is charged.</p></details>
+
+    <details><summary><span class="lang-es">¿Se indica medicación en todos los casos?</span><span class="lang-en">Is medication prescribed in every case?</span></summary>
+      <p class="lang-es">No. La medicación se indica únicamente cuando aporta un beneficio clínico claro. Si es necesaria, se conversan antes las opciones, los efectos esperables y los tiempos.</p>
+      <p class="lang-en">No. Medication is only prescribed when it brings a clear clinical benefit. If it is needed, we discuss the options, expected effects and timelines beforehand.</p></details>
 
     <details><summary><span class="lang-es">¿Cómo funcionan las recetas electrónicas?</span><span class="lang-en">How do electronic prescriptions work?</span></summary>
-      <p class="lang-es">Las recetas se gestionan durante las consultas. En cada sesión calculamos la medicación hasta la próxima cita, por eso conviene reservar con anticipación. Una vez emitida la receta, hay 10 días naturales para retirar la medicación en farmacia. Para mayor comodidad se puede usar la <a href="https://rempe.es/pacientes/" target="_blank" rel="noopener">app Rempe</a>.</p>
-      <p class="lang-en">Prescriptions are managed during consultations. In each session we calculate the medication until the next appointment, so it's best to book in advance. Once the prescription is issued, you have 10 days to pick up the medication at the pharmacy. For your convenience, you can download the <a href="https://rempe.es/pacientes/" target="_blank" rel="noopener">Rempe app</a>.</p></details>
+      <p class="lang-es">Cuando se indica tratamiento farmacológico, se emiten recetas electrónicas válidas para farmacia siguiendo la normativa vigente. Las recetas se gestionan durante las consultas. En cada sesión se calcula la medicación hasta la próxima cita, por eso conviene reservar con anticipación. Una vez emitida la receta, hay 10 días naturales para retirar la medicación en farmacia. Para mayor comodidad se puede usar la <a href="https://rempe.es/pacientes/" target="_blank" rel="noopener">app Rempe</a>.</p>
+      <p class="lang-en">When medication is prescribed, electronic prescriptions valid at any pharmacy are issued in line with current regulations. Prescriptions are managed during consultations. In each session we calculate the medication until the next appointment, so it's best to book in advance. Once the prescription is issued, you have 10 days to pick up the medication at the pharmacy. For your convenience, you can download the <a href='https://rempe.es/pacientes/' target="_blank" rel="noopener">Rempe app</a>.</p></details>
 
-    <details><summary><span class="lang-es">¿Puedo consultar si sospecho tener un diagnóstico concreto?</span><span class="lang-en">Can I consult if I suspect a specific diagnosis?</span></summary>
-      <p class="lang-es">Sí, es un motivo de consulta habitual: TDAH, trastorno bipolar, TOC o ansiedad, entre otros. En la primera consulta exploramos los síntomas y sus posibles explicaciones, porque muchos cuadros comparten características. Si hace falta profundizar, te propongo una <a href="atencion.html#evaluacion">evaluación diagnóstica</a>.</p>
-      <p class="lang-en">Yes, it's a common reason for consulting: ADHD, bipolar disorder, OCD or anxiety, among others. In the first appointment we explore the symptoms and their possible explanations, since many conditions share features. If a closer look is needed, I'll suggest a <a href="atencion.html#evaluacion">diagnostic assessment</a>.</p></details>
+    <details><summary><span class="lang-es">¿Se puede consultar ante la sospecha de un diagnóstico concreto?</span><span class="lang-en">Can I consult if I suspect a specific diagnosis?</span></summary>
+      <p class="lang-es">Sí, es un motivo de consulta habitual: TDAH, trastorno bipolar, TOC o ansiedad, entre otros. En la primera consulta se exploran los síntomas y sus posibles explicaciones, porque muchos cuadros comparten características. Si hace falta profundizar, propongo una <a href="atencion.html#evaluacion">evaluación diagnóstica</a>.</p>
+      <p class="lang-en">Yes, it's a common reason for consulting: ADHD, bipolar disorder, OCD or anxiety, among others. In the first appointment we explore the symptoms and their possible explanations, since many conditions share features. If a closer look is needed, I'll suggest a <a href='atencion.html#evaluacion'>diagnostic assessment</a>.</p></details>
 
     <details><summary><span class="lang-es">¿Se puede usar un seguro médico?</span><span class="lang-en">Do you work with medical insurance?</span></summary>
       <p class="lang-es">No, la atención es privada y no la cubren los seguros.</p>
@@ -73,10 +84,11 @@
       <p class="lang-es">No. Si hay riesgo o una crisis, lo importante es pedir ayuda enseguida: el 112 y el 024 (línea de atención a la conducta suicida) atienden las 24 horas, y también se puede ir a urgencias del centro de salud más cercano. Fuera de España, al número de emergencias de cada país.</p>
       <p class="lang-en">No. If you are at risk or going through a crisis, call 112 or 024 (Spain's suicide prevention line), or go to your nearest emergency department. If you are outside Spain, call your local emergency number.</p></details>
   </div>
+  </div>
 
-  <div class="faq-ayuda">
-    <p class="lang-es">¿Alguna otra pregunta? Respondo por WhatsApp o correo.</p>
-    <p class="lang-en">Can't find your question? Message me.</p>
+  <div class="faq-ayuda tcard">
+    <h3><span class="lang-es">¿Otra duda?</span><span class="lang-en">Another question?</span></h3>
+    <p><span class="lang-es">Respondo por WhatsApp o correo.</span><span class="lang-en">Message me on WhatsApp or by email.</span></p>
     <div class="btnrow">
       <a class="btn-outline" href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn-outline" href="mailto:info@ariechavarria.com"><span class="lang-es">Correo</span><span class="lang-en">Email</span></a>
@@ -89,17 +101,17 @@
       <div class="fname">Ariadna Echavarría Rodríguez</div>
       <p><span class="lang-es">Médica especialista en psiquiatría de adultos</span><span class="lang-en">Medical doctor specialized in adult psychiatry</span></p>
       <p><span class="lang-es">Atención online</span><span class="lang-en">Online care</span></p>
-      <p class="pie-urgencias"><span class="lang-es">No atiendo urgencias. Si hay riesgo, el 112 y el 024 atienden las 24 horas.</span><span class="lang-en">I don't provide emergency care. If you are at risk, call 112 or 024 (Spain).</span></p>
+      <p class="pie-urgencias"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span class="lang-es">No atiendo urgencias. Si hay riesgo, el <b>112</b> y el <b>024</b> atienden las 24 horas.</span><span class="lang-en">I don't provide emergency care. If you are at risk, call <b>112</b> or <b>024</b> (Spain).</span></p>
     </div>
     <div class="footer-col">
       <h4><span class="lang-es">Contacto</span><span class="lang-en">Contact</span></h4>
       <ul>
         <li><a href="https://wa.me/34623976730" target="_blank" rel="noopener">+34 623 97 67 30</a></li>
         <li><a href="mailto:info@ariechavarria.com">info@ariechavarria.com</a></li>
-        <li><a href="citas.html"><span class="lang-es">Solicitar cita</span><span class="lang-en">Book an appointment</span></a></li>
+        <li><a class="destacado" href="citas.html"><span class="lang-es">Solicitar cita</span><span class="lang-en">Book an appointment</span></a></li>
       </ul>
     </div>
-    <div class="footer-col">
+    <div class="footer-col secciones">
       <h4><span class="lang-es">Secciones</span><span class="lang-en">Sections</span></h4>
       <ul>
         <li><a href="sobre.html"><span class="lang-es">Sobre mí</span><span class="lang-en">About</span></a></li>

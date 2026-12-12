@@ -12,7 +12,7 @@
 /* Modo oscuro (por defecto): carbón cálido, nunca negro */
 :root{
   color-scheme:dark;
-  --bg:#161513; --card:#201e1b; --ink:#efeae2; --muted:#a8a095;
+  --bg:#161513; --card:#201e1b; --ink:#efeae2; --muted:#b8b0a5;
   --accent:#d2bfa8; --on-accent:#161513; --accent-hover:#ddcdb9;
   --accent-soft:rgba(210,191,168,.10);
   --line:rgba(239,234,226,.12); --border-subtle:var(--line);
@@ -26,7 +26,7 @@
 /* Modo claro: papel hueso, tinta cálida, verde salvia profundo */
 :root[data-theme="light"]{
   color-scheme:light;
-  --bg:#f6f2eb; --card:#efeae1; --ink:#1e1c1a; --muted:#635c54;
+  --bg:#f6f2eb; --card:#efeae1; --ink:#1e1c1a; --muted:#57514a;
   --accent:#495c44; --on-accent:#f6f2eb; --accent-hover:#3c4d38;
   --accent-soft:rgba(73,92,68,.09);
   --line:rgba(30,28,26,.12);
@@ -70,9 +70,11 @@ body.en .lang-en{ display:revert; }
 .langswitch button.active{ background:var(--accent); color:var(--on-accent); }
 .themetoggle{ display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; border:1px solid var(--line); background:transparent; color:var(--ink); border-radius:999px; cursor:pointer; font-size:.95rem; line-height:1; transition:border-color var(--t); }
 .themetoggle:hover{ border-color:var(--accent); }
+.ico{ display:block; flex:none; }
+.icon-sol, .icon-luna{ display:inline-flex; }
 .icon-luna{ display:none; }
 :root[data-theme="light"] .icon-sol{ display:none; }
-:root[data-theme="light"] .icon-luna{ display:inline; }
+:root[data-theme="light"] .icon-luna{ display:inline-flex; }
 .nav-cta{ display:none; }
 .nav .nav-cta{ display:inline-flex; }
 .nav-cta.btn{ color:var(--on-accent) !important; padding:.6rem 1.2rem; min-height:42px; font-size:.9rem; }
@@ -142,7 +144,10 @@ strong{ font-weight:600; color:var(--ink); }
 .cards{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); column-gap:2.4rem; }
 .card{ display:block; padding:1.4rem 0 1.6rem; border-top:1px solid var(--line); text-decoration:none; color:var(--ink); }
 .card h3{ font-family:var(--serif); font-weight:400; font-size:1.42rem; line-height:1.2; color:var(--ink); margin-bottom:.5rem; transition:color var(--t); }
-.card h3::after{ content:" →"; color:var(--accent); font-family:var(--sans); font-size:.9em; }
+/* Flecha de línea en SVG (como carácter, el iPhone a veces la muestra como emoji) */
+.card h3::after{ content:""; display:inline-block; width:.72em; height:.72em; margin-left:.35em; vertical-align:.02em; background:var(--accent);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat; }
 .card:hover h3{ color:var(--accent); }
 .card p{ font-size:.95rem; color:var(--muted); margin:0; }
 
@@ -259,6 +264,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible{ outline:2px solid 
   .hero .photo{ order:2; width:100%; max-width:440px; justify-self:end; }
   .hero-texto{ order:1; }
   .intro{ padding-top:1rem; }
+  /* Pantallas altas: el aire sobrante va alrededor de la portada, no entre las tarjetas y el pie */
+  main.inicio{ display:flex; flex-direction:column; }
+  main.inicio .hero{ flex:1 0 auto; width:100%; }
+  main.inicio .intro{ padding-bottom:3rem; }
 
   /* Atención y Citas: dos columnas con líneas finas */
   main.tarjetas{ max-width:1120px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:clamp(2.5rem,5vw,4.5rem); align-content:start; }
@@ -273,7 +282,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible{ outline:2px solid 
   main.tarjetas .report-list .rmeta{ color:var(--accent); font-weight:600; font-size:.95rem; }
 
   /* Sobre mí */
-  main.sobre{ display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:clamp(3rem,6vw,5.5rem); align-items:start; }
+  main.sobre{ display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:clamp(3rem,6vw,5.5rem); align-items:center; align-content:center; padding-bottom:3.5rem; }
   .sobre-areas{ margin-top:0; padding:0 0 0 clamp(2rem,4vw,3rem); border-top:0; border-left:1px solid var(--line); }
   .sobre-areas h2{ margin-top:0; }
   .sobre-areas > div{ margin-bottom:0 !important; }

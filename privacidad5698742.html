@@ -11,21 +11,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Política de privacidad · Ariadna Echavarría Rodríguez</title>
 <meta name="robots" content="noindex">
+<script>try{ if(localStorage.getItem('tema') === 'claro') document.documentElement.dataset.theme = 'light'; }catch(e){}</script>
 <style>
-@font-face{ font-family:"Fraunces"; font-style:normal; font-weight:300 600; font-display:swap; src:url("fonts/fraunces.woff2") format("woff2"); }
-@font-face{ font-family:"Hanken Grotesk"; font-style:normal; font-weight:400 600; font-display:swap; src:url("fonts/hanken-grotesk.woff2") format("woff2"); }
+@font-face{ font-family:"Newsreader"; font-style:normal; font-weight:200 800; font-display:swap; src:url("fonts/newsreader.woff2") format("woff2"); }
+@font-face{ font-family:"Newsreader"; font-style:italic; font-weight:200 800; font-display:swap; src:url("fonts/newsreader-italic.woff2") format("woff2"); }
+@font-face{ font-family:"Plus Jakarta Sans"; font-style:normal; font-weight:200 800; font-display:swap; src:url("fonts/plus-jakarta-sans.woff2") format("woff2"); }
 </style>
 <style>
-  :root{ --bg:#f5f3ee; --ink:#20231f; --muted:#6d6f66; --line:#e2ded3; --accent:#4a6152; }
+  :root{ color-scheme:dark; --bg:#161513; --ink:#efeae2; --text:#e4ded5; --muted:#a8a095; --line:rgba(239,234,226,.12); --accent:#d2bfa8; }
+  :root[data-theme="light"]{ color-scheme:light; --bg:#f6f2eb; --ink:#1e1c1a; --text:#2a2724; --muted:#635c54; --line:rgba(30,28,26,.12); --accent:#495c44; }
   *{ box-sizing:border-box; margin:0; padding:0; }
-  body{ background:var(--bg); color:var(--ink); font-family:"Hanken Grotesk",sans-serif; font-size:16px; line-height:1.7; padding:0 24px; -webkit-font-smoothing:antialiased; }
+  body{ background:var(--bg); color:var(--ink); font-family:"Plus Jakarta Sans",system-ui,sans-serif; font-size:16.5px; line-height:1.68; padding:0 24px; -webkit-font-smoothing:antialiased; }
   .wrap{ max-width:660px; margin:0 auto; padding:8vh 0 12vh; }
   .back{ display:inline-block; color:var(--accent); text-decoration:none; font-size:.9rem; margin-bottom:2.5rem; }
   .back:hover{ text-decoration:underline; }
-  h1{ font-family:"Fraunces",serif; font-weight:400; font-size:2.4rem; margin-bottom:1.5rem; letter-spacing:-.01em; }
-  h2{ font-family:"Fraunces",serif; font-style:italic; font-weight:400; font-size:1.2rem; color:var(--accent); margin:2.2rem 0 .8rem; }
-  p{ margin-bottom:1rem; color:#33362f; }
-  ul{ margin:0 0 1rem 1.1rem; color:#33362f; }
+  h1{ font-family:"Newsreader",Georgia,serif; font-weight:400; font-size:2.4rem; margin-bottom:1.5rem; letter-spacing:-.01em; }
+  h2{ font-family:"Newsreader",Georgia,serif; font-style:italic; font-weight:400; font-size:1.2rem; color:var(--accent); margin:2.2rem 0 .8rem; }
+  p{ margin-bottom:1rem; color:var(--text); }
+  ul{ margin:0 0 1rem 1.1rem; color:var(--text); }
   li{ margin-bottom:.4rem; }
   a{ color:var(--accent); }
   .updated{ color:var(--muted); font-size:.85rem; margin-top:3rem; padding-top:1.2rem; border-top:1px solid var(--line); }

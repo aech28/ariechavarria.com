@@ -79,8 +79,8 @@
       <p class="lang-en">No, care is private and not covered by insurance.</p></details>
 
     <details><summary><span class="lang-es">¿Se puede hacer la consulta en inglés?</span><span class="lang-en">Can appointments be in English?</span></summary>
-      <p class="lang-es">Sí. La atención en inglés se ofrece solo en consulta privada, no a través de seguros médicos.</p>
-      <p class="lang-en">Yes. Care in English is offered only in private practice, not through medical insurance.</p></details>
+      <p class="lang-es">Sí, la consulta puede hacerse en inglés.</p>
+      <p class="lang-en">Yes, appointments can be held in English.</p></details>
 
     <details><summary><span class="lang-es">¿Qué pasa si hay problemas técnicos durante la videoconsulta?</span><span class="lang-en">What if there are technical problems during the video consultation?</span></summary>
       <p class="lang-es">Si la conexión falla, me pondré en contacto directamente por teléfono para continuar la sesión sin interrupciones.</p>
@@ -168,6 +168,10 @@ function closeNav(){
   try{ l = localStorage.getItem('lang') || 'es'; }catch(e){}
   setLang(l);
   var anio = document.querySelector('.anio'); if(anio) anio.textContent = new Date().getFullYear();
+  document.addEventListener('keydown', function(e){
+    var n = document.getElementById('navlinks');
+    if(e.key === 'Escape' && n && n.classList.contains('open')){ closeNav(); var t = document.querySelector('.navtoggle'); if(t) t.focus(); }
+  });
 })();
 
 </script>

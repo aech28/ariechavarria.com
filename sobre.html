@@ -138,6 +138,10 @@ function closeNav(){
   try{ l = localStorage.getItem('lang') || 'es'; }catch(e){}
   setLang(l);
   var anio = document.querySelector('.anio'); if(anio) anio.textContent = new Date().getFullYear();
+  document.addEventListener('keydown', function(e){
+    var n = document.getElementById('navlinks');
+    if(e.key === 'Escape' && n && n.classList.contains('open')){ closeNav(); var t = document.querySelector('.navtoggle'); if(t) t.focus(); }
+  });
 })();
 
 </script>

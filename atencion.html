@@ -10,6 +10,8 @@
 <script>try{ if(localStorage.getItem('tema') === 'claro') document.documentElement.dataset.theme = 'light'; }catch(e){}</script>
 <link rel="preload" href="fonts/crimson-pro.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/spline-sans-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/crimson-pro-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilos.css?v=2027">
 </head>
 <body id="top">
@@ -71,7 +73,7 @@
 
     <div class="tcard" id="puntual" style="grid-column:1 / -1;">
       <div class="tcard-head">
-        <div><span class="eyebrow"><span class="lang-es">20 min aprox. - Entre sesiones</span><span class="lang-en">Approx. 20 min</span></span><h3><span class="lang-es">Consulta puntual</span><span class="lang-en">One-off consultation</span></h3></div>
+        <div><span class="eyebrow"><span class="lang-es">20 min aprox. - Entre sesiones</span><span class="lang-en">Approx. 20 min - Between sessions</span></span><h3><span class="lang-es">Consulta puntual</span><span class="lang-en">One-off consultation</span></h3></div>
         <span class="precio"><span class="lang-es">46 €</span><span class="lang-en">€46</span></span>
       </div>
       <p class="lang-es">Para consultar algo puntual entre una sesión de seguimiento y la siguiente. No reemplaza al seguimiento. Se solicita por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a>: habilito horarios y envío el enlace para elegir el que mejor convenga.</p>
@@ -95,14 +97,14 @@
       </div>
     <div class="tcard">
         <div class="tcard-head"><h3><span class="lang-es">Sesiones adicionales</span><span class="lang-en">Additional sessions</span></h3><span class="eyebrow"><span class="lang-es">Incluidas</span><span class="lang-en">Included</span></span></div>
-        <p><span class="lang-es">Si la evaluación necesita más tiempo, las sesiones extra no tienen costo. Ofrezco horarios durante el mes siguiente; si ninguno resulta posible, se coordina más adelante.</span><span class="lang-en">If the assessment needs more time, extra sessions are free of charge. I'll offer you times during the following month; if none work for you, we'll arrange it later.</span></p>
+        <p><span class="lang-es">Si la evaluación necesita más tiempo, las sesiones extra no tienen coste. Ofrezco horarios durante el mes siguiente; si ninguno resulta posible, se coordina más adelante.</span><span class="lang-en">If the assessment needs more time, extra sessions are free of charge. I'll offer you times during the following month; if none work for you, we'll arrange it later.</span></p>
       </div>
   </div>
 
   <h2><span class="lang-es">Informes</span><span class="lang-en">Medical reports</span></h2>
   <div class="grid2">
     <div class="tcard">
-      <div class="tcard-head"><div><span class="eyebrow"><span class="lang-es">48 hs hábiles</span><span class="lang-en">48 business hours</span></span><h3><span class="lang-es">Informe breve</span><span class="lang-en">Brief report</span></h3></div><span class="precio"><span class="lang-es">37 €</span><span class="lang-en">€37</span></span></div>
+      <div class="tcard-head"><div><span class="eyebrow"><span class="lang-es">48 h hábiles</span><span class="lang-en">48 business hours</span></span><h3><span class="lang-es">Informe breve</span><span class="lang-en">Brief report</span></h3></div><span class="precio"><span class="lang-es">37 €</span><span class="lang-en">€37</span></span></div>
       <p class="lang-es">Resumen conciso del proceso para usos puntuales: bajas, trámites médicos o administrativos. Recoge los datos esenciales sin desarrollar el contenido de las sesiones.</p>
       <p class="lang-en">A concise summary for specific needs: sick leave, medical or administrative procedures. Covers the essential information without detailing session content.</p>
       <div class="btnrow"><a class="btn-outline" href="https://buy.stripe.com/14AbJ1ei7dXXfq7aWb4ZG08" target="_blank" rel="noopener"><span class="lang-es">Solicitar informe breve</span><span class="lang-en">Request brief report</span></a></div>
@@ -119,11 +121,11 @@
     <div class="tcard">
       <h3><span class="lang-es">Recetas</span><span class="lang-en">Prescriptions</span></h3>
       <p class="lang-es">Las recetas se gestionan durante las consultas. En cada sesión se calcula la medicación hasta la próxima cita, por eso conviene reservar con anticipación. Una vez emitida la receta, hay 10 días naturales para retirar la medicación en farmacia. Para mayor comodidad se puede usar la <a href="https://rempe.es/pacientes/" target="_blank" rel="noopener">app Rempe</a>.</p>
-      <p class="lang-en">Prescriptions are managed during consultations. In each session we work out enough medication to last until the next appointment, so it's best to book in advance. Once the prescription is issued, you have 10 days to pick up the medication at the pharmacy. For your convenience, you can download the <a href='https://rempe.es/pacientes/' target="_blank" rel="noopener">Rempe app</a>.</p>
+      <p class="lang-en">Prescriptions are managed during consultations. In each session we work out enough medication to last until the next appointment, so it's best to book in advance. Once the prescription is issued, you have 10 calendar days to pick up the medication at the pharmacy. For your convenience, you can download the <a href='https://rempe.es/pacientes/' target="_blank" rel="noopener">Rempe app</a>.</p>
     </div>
     <div class="tcard">
       <h3><span class="lang-es">Modificaciones y cancelaciones</span><span class="lang-en">Modifications and cancellations</span></h3>
-      <p class="lang-es">Para cambiar la fecha de la cita, basta con escribirme por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a> con al menos 48 horas hábiles de antelación (no cuentan fines de semana, festivos ni mis vacaciones): el pago se traslada a la nueva cita, sin costo. Si la cita se cancela, o se cambia o cancela directamente desde Google Calendar, devuelvo lo pagado menos la comisión de Stripe, que no se recupera. Pasado ese plazo, la sesión se cobra entera.</p>
+      <p class="lang-es">Para cambiar la fecha de la cita, basta con escribirme por <a href="https://wa.me/34623976730" target="_blank" rel="noopener">WhatsApp</a> o <a href="mailto:info@ariechavarria.com">correo</a> con al menos 48 horas hábiles de antelación (no cuentan fines de semana, festivos ni mis vacaciones): el pago se traslada a la nueva cita, sin coste. Si la cita se cancela, o se cambia o cancela directamente desde Google Calendar, devuelvo lo pagado menos la comisión de Stripe, que no se recupera. Pasado ese plazo, la sesión se cobra entera.</p>
       <p class="lang-en">You can reschedule your appointment by messaging me via <a href='https://wa.me/34623976730' target="_blank" rel="noopener">WhatsApp</a> or <a href='mailto:info@ariechavarria.com'>email</a> at least 48 business hours in advance (weekends, public holidays and my holiday periods don't count): your payment transfers to the new appointment at no cost. If you cancel, or if you reschedule or cancel on your own through Google Calendar, the amount paid is refunded minus Stripe's processing fee, which is non-recoverable. After that deadline, the full session is charged.</p>
     </div>
   </div>

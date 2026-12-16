@@ -202,6 +202,7 @@ a.tcard:hover .go{ transform:translateX(2px); }
 .block p, .block li{ font-size:.95rem; }
 .block[id], .tcard[id]{ scroll-margin-top:84px; }
 .note{ color:var(--soft); font-size:.88rem; margin-top:1.6rem; }
+.lead + .note.condiciones{ margin-top:.6rem; margin-bottom:1.6rem; }
 .seccion-lead{ margin-bottom:1rem; }
 
 /* ---------- Citas: horarios y dudas ---------- */

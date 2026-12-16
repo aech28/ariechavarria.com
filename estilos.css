@@ -92,7 +92,8 @@ body.en .lang-en{ display:revert; }
   .navlinks > a:not(.btn){ display:flex; align-items:center; min-height:44px; font-size:1rem; color:var(--muted); }
   .navlinks .nav-cta.btn{ margin:.6rem 0 .4rem; min-height:50px; font-size:.95rem; }
   .navlinks .langswitch{ display:inline-flex; align-self:flex-start; margin-top:.4rem; background:var(--bg); }
-  .langswitch button{ min-width:48px; min-height:40px; }
+  .langswitch button{ min-width:48px; min-height:44px; }
+  .brand{ line-height:44px; }
   .themetoggle{ width:44px; height:44px; background:transparent; }
 }
 
@@ -107,6 +108,8 @@ h1{ font-family:var(--serif); font-weight:500; font-size:clamp(2.15rem,1.4rem + 
 .page-head .lead{ color:var(--muted); font-size:.98rem; margin:0; }
 h2{ font-family:var(--serif); font-weight:500; font-style:italic; font-size:clamp(1.55rem,1.25rem + 1vw,2rem); line-height:1.2; color:var(--ink); margin:clamp(2.6rem,6vw,3.6rem) 0 1rem; text-wrap:balance; }
 h3{ font-family:var(--serif); font-weight:500; font-size:1.4rem; line-height:1.2; margin-bottom:.5rem; }
+/* h2 con el aspecto de un h3 (para no saltar niveles de título sin cambiar el diseño) */
+.h3{ font-family:var(--serif); font-weight:500; font-style:normal; font-size:1.4rem; line-height:1.2; margin:0 0 .5rem; color:inherit; text-wrap:wrap; }
 p{ margin-bottom:1rem; color:var(--muted); max-width:var(--read); }
 p:last-child{ margin-bottom:0; }
 ul{ margin:.3rem 0 1rem 1.15rem; color:var(--muted); max-width:var(--read); }
@@ -141,7 +144,7 @@ strong{ font-weight:600; color:var(--ink); }
 .tcard{ display:flex; flex-direction:column; gap:.9rem; background:var(--s1); border-radius:var(--r); padding:1.3rem; color:var(--ink); text-decoration:none; transition:background-color var(--t); }
 a.tcard:hover{ background:var(--s2); }
 a.tcard:hover .go{ transform:translateX(2px); }
-.tcard h3{ margin:0; }
+.tcard h3, .tcard .h3{ margin:0; }
 .tcard p{ font-size:.9rem; line-height:1.6; margin:0; }
 .tcard-head{ display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; }
 .tcard-head > div{ display:flex; flex-direction:column; gap:.25rem; min-width:0; }
@@ -203,12 +206,12 @@ a.tcard:hover .go{ transform:translateX(2px); }
 
 /* ---------- Citas: horarios y dudas ---------- */
 .citas-info{ margin-top:20px; background:var(--s1); }
-.citas-info h3{ display:flex; align-items:center; gap:.6rem; font-family:var(--sans); font-size:1rem; font-weight:600; margin-bottom:.8rem; }
-.citas-info h3 .ico{ color:var(--accent); }
+.citas-info h3, .citas-info .h3{ display:flex; align-items:center; gap:.6rem; font-family:var(--sans); font-size:1rem; font-weight:600; margin-bottom:.8rem; }
+.citas-info h3 .ico, .citas-info .h3 .ico{ color:var(--accent); }
 .citas-info p{ font-size:.9rem; margin-bottom:.8rem; }
 .dudas{ display:flex; flex-direction:column; gap:.35rem; background:var(--bg); border-radius:var(--r); padding:1.2rem; }
 .dudas p{ font-size:.9rem; margin:0 0 .3rem; }
-.dudas a{ display:inline-flex; align-items:center; min-height:36px; color:var(--ink); font-weight:500; font-size:.9rem; text-decoration:none; overflow-wrap:anywhere; }
+.dudas a{ display:inline-flex; align-items:center; min-height:44px; margin:-4px 0; color:var(--ink); font-weight:500; font-size:.9rem; text-decoration:none; overflow-wrap:anywhere; }
 .dudas a:hover{ color:var(--accent); }
 h2.block{ scroll-margin-top:84px; }
 
@@ -240,15 +243,15 @@ details p{ font-size:.93rem; }
 .site-footer{ flex-shrink:0; background:var(--s1); margin-top:2rem; }
 .footer-top{ max-width:var(--maxw); margin:0 auto; padding:2.6rem 20px 2rem; display:grid; grid-template-columns:1fr 1fr; gap:2rem; }
 .footer-brand{ grid-column:1 / -1; display:flex; flex-direction:column; gap:.4rem; }
-.footer-col h4{ font-family:var(--mono); font-size:.7rem; font-weight:400; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:.6rem; }
+.footer-col h2{ font-family:var(--mono); font-style:normal; font-size:.7rem; font-weight:400; line-height:1.65; text-wrap:wrap; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin:0 0 .6rem; }
 .footer-brand .fname{ font-family:var(--serif); font-size:1.25rem; font-weight:500; }
 .footer-brand p{ font-size:.88rem; margin:0; }
 .pie-urgencias{ display:flex; align-items:flex-start; gap:.6rem; background:var(--tint); border:1px solid var(--tint-line); border-radius:var(--r); padding:.8rem .9rem; margin-top:.6rem !important; max-width:24rem; font-size:.8rem !important; line-height:1.55; color:var(--ink) !important; }
 .pie-urgencias .ico{ color:var(--accent); margin-top:.1rem; }
 .pie-urgencias b{ font-family:var(--mono); font-weight:500; }
 .footer-col ul{ list-style:none; margin:0; }
-.footer-col li{ margin:0; }
-.footer-col a{ display:inline-flex; align-items:center; min-height:40px; color:var(--ink); text-decoration:none; font-size:.9rem; transition:color var(--t); }
+.footer-col li{ margin:0; display:flex; }
+.footer-col a{ display:inline-flex; align-items:center; min-height:44px; min-width:44px; margin:-2px 0; color:var(--ink); text-decoration:none; font-size:.9rem; transition:color var(--t); }
 .footer-col.secciones a{ color:var(--muted); }
 .footer-col a:hover{ color:var(--accent); }
 .footer-col a.destacado{ color:var(--accent); font-weight:500; }
@@ -319,8 +322,37 @@ a:focus-visible, button:focus-visible, summary:focus-visible{ outline:2px solid 
   main.faq > .page-head{ grid-column:1; grid-row:1; }
   main.faq > .faq-ayuda{ grid-column:1; grid-row:2; margin-top:0; }
   main.faq > .faq-cuerpo{ grid-column:2; grid-row:1 / span 3; }
+  main.faq .page-title{ font-size:2.2rem; white-space:nowrap; }
 
   .contacto-grid{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+}
+
+@media (min-width:1280px){
+  /* FAQ: columna del título con lugar para "Preguntas frecuentes" en un renglón */
+  main.faq{ grid-template-columns:410px minmax(0,1fr); }
+  main.faq .page-title{ font-size:3rem; }
+}
+
+/* ---------- Celulares angostos: nada en dos renglones ---------- */
+@media (max-width:479px){
+  /* etiqueta larga al lado del precio ("Approx. 20 min - Between sessions") */
+  body.en .eyebrow-larga{ letter-spacing:.04em; }
+}
+@media (max-width:374px){
+  .brand{ font-size:1.05rem; }
+}
+@media (max-width:359px){
+  .nav{ gap:.5rem; }
+  .brand{ font-size:.875rem; }
+  .page-title{ font-size:1.75rem; }
+  .tcard{ padding:1.1rem; }
+  .tcard h3, .tcard .h3{ font-size:1.15rem; }
+  .cards .tcard{ padding:1.1rem; }
+  .eyebrow{ font-size:.65rem; letter-spacing:.06em; }
+  .tcard-head{ gap:.5rem; }
+  .eyebrow-larga, body.en .eyebrow-larga{ font-size:.6rem; letter-spacing:.02em; }
+  .btn, .btn-outline{ padding:.85rem 1rem; font-size:.9rem; }
+  .btn-lg{ padding:1rem 1.2rem; font-size:.95rem; }
 }
 
 /* ---------- Sin movimiento para quien lo pide ---------- */

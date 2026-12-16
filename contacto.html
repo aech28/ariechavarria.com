@@ -52,7 +52,7 @@
     <div class="ctarjeta">
       <span class="eyebrow"><span class="lang-es">Agenda online</span><span class="lang-en">Online booking</span></span>
       <h2 class="h3"><span class="lang-es">Reservar directamente</span><span class="lang-en">Book directly</span></h2>
-      <p><span class="lang-es">En la página de reservas se elige horario y se paga la primera consulta o el seguimiento.</span><span class="lang-en">On the booking page you can choose a time and pay for your first appointment or follow-up.</span></p>
+      <p><span class="lang-es">En la página de reservas se elige horario y se paga la primera consulta o el seguimiento. La consulta puntual se pide por WhatsApp o correo.</span><span class="lang-en">On the booking page you can choose a time and pay for your first appointment or follow-up. One-off consultations are requested by WhatsApp or email.</span></p>
       <div class="btnrow"><a class="btn" href="citas.html"><span class="lang-es">Ir a reservar</span><span class="lang-en">Go to booking</span><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div>
@@ -127,7 +127,7 @@ function closeNav(){
 }
 (function(){
   var l = 'es';
-  try{ l = localStorage.getItem('lang') || 'es'; }catch(e){}
+  try{ l = localStorage.getItem('lang') || ((navigator.language || '').slice(0,2).toLowerCase() === 'en' ? 'en' : 'es'); }catch(e){}
   setLang(l);
   var anio = document.querySelector('.anio'); if(anio) anio.textContent = new Date().getFullYear();
   document.addEventListener('keydown', function(e){

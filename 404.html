@@ -104,7 +104,7 @@ function closeNav(){
 }
 (function(){
   var l = 'es';
-  try{ l = localStorage.getItem('lang') || 'es'; }catch(e){}
+  try{ l = localStorage.getItem('lang') || ((navigator.language || '').slice(0,2).toLowerCase() === 'en' ? 'en' : 'es'); }catch(e){}
   setLang(l);
   var anio = document.querySelector('.anio'); if(anio) anio.textContent = new Date().getFullYear();
   document.addEventListener('keydown', function(e){
